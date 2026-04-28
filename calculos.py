@@ -27,7 +27,7 @@ class Calculadora:
                 "gato": {"dose": 0.3, "conc": 10}
             },
             "quetamina": {
-                "cao": {"dose": 0.5, "conc": 100}, # Usei 0.5mg/kg e conc 50mg/ml
+                "cao": {"dose": 0.5, "conc": 100}, 
                 "gato": {"dose": 0.5, "conc": 100}
             },
             "dipirona": {
